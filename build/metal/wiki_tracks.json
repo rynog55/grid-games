@@ -1,0 +1,760 @@
+{
+"ride": [
+[
+1,
+"Fight Fire with Fire",
+"4:44",
+"HUB"
+],
+[
+2,
+"Ride the Lightning",
+"6:37",
+"HUMB"
+],
+[
+3,
+"For Whom the Bell Tolls",
+"5:11",
+"HUB"
+],
+[
+4,
+"Fade to Black",
+"6:55",
+"HUKB"
+],
+[
+5,
+"Trapped Under Ice",
+"4:04",
+"HUK"
+],
+[
+6,
+"Escape",
+"4:24",
+"HUK"
+],
+[
+7,
+"Creeping Death",
+"6:36",
+"HUKB"
+],
+[
+8,
+"The Call of Ktulu",
+"8:55",
+"HUMB"
+]
+],
+"master": [
+[
+1,
+"Battery",
+"5:13",
+"HU"
+],
+[
+2,
+"Master of Puppets",
+"8:36",
+"HUKB"
+],
+[
+3,
+"The Thing That Should Not Be",
+"6:37",
+"HUK"
+],
+[
+4,
+"Welcome Home (Sanitarium)",
+"6:28",
+"HUK"
+],
+[
+5,
+"Disposable Heroes",
+"8:17",
+"HUK"
+],
+[
+6,
+"Leper Messiah",
+"5:40",
+"HU"
+],
+[
+7,
+"Orion",
+"8:28",
+"HUB"
+],
+[
+8,
+"Damage, Inc.",
+"5:33",
+"HUKB"
+]
+],
+"justice": [
+[
+1,
+"Blackened",
+"6:42",
+"HUN"
+],
+[
+2,
+"...And Justice for All",
+"9:46",
+"HUK"
+],
+[
+3,
+"Eye of the Beholder",
+"6:25",
+"HUK"
+],
+[
+4,
+"One",
+"7:26",
+"HU"
+],
+[
+5,
+"The Shortest Straw",
+"6:35",
+"HU"
+],
+[
+6,
+"Harvester of Sorrow",
+"5:45",
+"HU"
+],
+[
+7,
+"The Frayed Ends of Sanity",
+"7:43",
+"HUK"
+],
+[
+8,
+"To Live Is to Die",
+"9:49",
+"HUB"
+],
+[
+9,
+"Dyers Eve",
+"5:14",
+"HUK"
+]
+],
+"black": [
+[
+1,
+"Enter Sandman",
+"5:31",
+"HUK"
+],
+[
+2,
+"Sad but True",
+"5:24",
+"HU"
+],
+[
+3,
+"Holier than Thou",
+"3:47",
+"HU"
+],
+[
+4,
+"The Unforgiven",
+"6:27",
+"HUK"
+],
+[
+5,
+"Wherever I May Roam",
+"6:44",
+"HU"
+],
+[
+6,
+"Don't Tread on Me",
+"4:00",
+"HU"
+],
+[
+7,
+"Through the Never",
+"4:04",
+"HUK"
+],
+[
+8,
+"Nothing Else Matters",
+"6:28",
+"HU"
+],
+[
+9,
+"Of Wolf and Man",
+"4:16",
+"HUK"
+],
+[
+10,
+"The God That Failed",
+"5:08",
+"HU"
+],
+[
+11,
+"My Friend of Misery",
+"6:49",
+"HUN"
+],
+[
+12,
+"The Struggle Within",
+"3:53",
+"HU"
+]
+],
+"load": [
+[
+1,
+"Ain't My Bitch",
+"5:04",
+"HU"
+],
+[
+2,
+"2 X 4",
+"5:28",
+"HUK"
+],
+[
+3,
+"The House Jack Built",
+"6:39",
+"HUK"
+],
+[
+4,
+"Until It Sleeps",
+"4:28",
+"HU"
+],
+[
+5,
+"King Nothing",
+"5:30",
+"HUK"
+],
+[
+6,
+"Hero of the Day",
+"4:22",
+"HUK"
+],
+[
+7,
+"Bleeding Me",
+"8:18",
+"HUK"
+],
+[
+8,
+"Cure",
+"4:54",
+"HU"
+],
+[
+9,
+"Poor Twisted Me",
+"4:00",
+"HU"
+],
+[
+10,
+"Wasting My Hate",
+"3:57",
+"HUK"
+],
+[
+11,
+"Mama Said",
+"5:20",
+"HU"
+],
+[
+12,
+"Thorn Within",
+"5:52",
+"HUK"
+],
+[
+13,
+"Ronnie",
+"5:17",
+"HU"
+],
+[
+14,
+"The Outlaw Torn",
+"9:49",
+"HU"
+]
+],
+"reload": [
+[
+1,
+"Fuel",
+"4:29",
+"HUK"
+],
+[
+2,
+"The Memory Remains",
+"4:39",
+"HU"
+],
+[
+3,
+"Devil's Dance",
+"5:18",
+"HU"
+],
+[
+4,
+"The Unforgiven II",
+"6:36",
+"HUK"
+],
+[
+5,
+"Better than You",
+"5:21",
+"HU"
+],
+[
+6,
+"Slither",
+"5:13",
+"HUK"
+],
+[
+7,
+"Carpe Diem Baby",
+"6:12",
+"HUK"
+],
+[
+8,
+"Bad Seed",
+"4:05",
+"HUK"
+],
+[
+9,
+"Where the Wild Things Are",
+"6:52",
+"HUN"
+],
+[
+10,
+"Prince Charming",
+"6:04",
+"HU"
+],
+[
+11,
+"Low Man's Lyric",
+"7:36",
+"HU"
+],
+[
+12,
+"Attitude",
+"5:16",
+"HU"
+],
+[
+13,
+"Fixxxer",
+"8:15",
+"HUK"
+]
+],
+"anger": [
+[
+1,
+"Frantic",
+"5:50",
+""
+],
+[
+2,
+"St. Anger",
+"7:21",
+""
+],
+[
+3,
+"Some Kind of Monster",
+"8:25",
+""
+],
+[
+4,
+"Dirty Window",
+"5:24",
+""
+],
+[
+5,
+"Invisible Kid",
+"8:30",
+""
+],
+[
+6,
+"My World",
+"5:45",
+""
+],
+[
+7,
+"Shoot Me Again",
+"7:10",
+""
+],
+[
+8,
+"Sweet Amber",
+"5:27",
+""
+],
+[
+9,
+"The Unnamed Feeling",
+"7:08",
+""
+],
+[
+10,
+"Purify",
+"5:13",
+""
+],
+[
+11,
+"All Within My Hands",
+"8:48",
+""
+]
+],
+"death": [
+[
+1,
+"That Was Just Your Life",
+"7:10",
+""
+],
+[
+2,
+"The End of the Line",
+"7:50",
+""
+],
+[
+3,
+"Broken, Beat & Scarred",
+"6:25",
+""
+],
+[
+4,
+"The Day That Never Comes",
+"7:55",
+""
+],
+[
+5,
+"All Nightmare Long",
+"8:01",
+""
+],
+[
+6,
+"Cyanide",
+"6:41",
+""
+],
+[
+7,
+"The Unforgiven III",
+"7:47",
+""
+],
+[
+8,
+"The Judas Kiss",
+"8:02",
+""
+],
+[
+9,
+"Suicide & Redemption",
+"9:57",
+""
+],
+[
+10,
+"My Apocalypse",
+"5:01",
+""
+]
+],
+"hardwired": [
+[
+1,
+"Hardwired",
+"3:10",
+""
+],
+[
+2,
+"Atlas, Rise!",
+"6:30",
+""
+],
+[
+3,
+"Now That We're Dead",
+"7:00",
+""
+],
+[
+4,
+"Moth into Flame",
+"5:50",
+""
+],
+[
+5,
+"Dream No More",
+"6:30",
+""
+],
+[
+6,
+"Halo on Fire",
+"8:15",
+""
+],
+[
+7,
+"Confusion",
+"6:43",
+""
+],
+[
+8,
+"ManUNkind",
+"6:55",
+""
+],
+[
+9,
+"Here Comes Revenge",
+"7:17",
+""
+],
+[
+10,
+"Am I Savage?",
+"6:30",
+""
+],
+[
+11,
+"Murder One",
+"5:45",
+""
+],
+[
+12,
+"Spit Out the Bone",
+"7:09",
+""
+],
+[
+13,
+"Lords of Summer",
+"7:10",
+"HUT"
+],
+[
+14,
+"Ronnie Rising Medley (A Light in the Black / Tarot Woman / Stargazer / Kill the King )\" ( medley of Rainbow covers)",
+"9:03",
+""
+],
+[
+15,
+"When a Blind Man Cries \" ( Deep Purple cover)",
+"4:35",
+""
+],
+[
+16,
+"Remember Tomorrow\" ( Iron Maiden cover)",
+"5:50",
+""
+],
+[
+17,
+"Helpless (Live)\" ( Diamond Head cover)",
+"3:08",
+""
+],
+[
+18,
+"Hit the Lights (Live)",
+"4:07",
+"HU"
+],
+[
+19,
+"The Four Horsemen (Live)",
+"5:19",
+"HUM"
+],
+[
+20,
+"Ride the Lightning (Live)",
+"6:56",
+"HUMB"
+],
+[
+21,
+"Fade to Black (Live)",
+"7:24",
+"HUKB"
+],
+[
+22,
+"Jump in the Fire (Live)",
+"5:13",
+"HUM"
+],
+[
+23,
+"For Whom the Bell Tolls (Live)",
+"4:32",
+"HUB"
+],
+[
+24,
+"Creeping Death (Live)",
+"6:43",
+"HUKB"
+],
+[
+25,
+"Metal Militia (Live)",
+"6:07",
+"HUM"
+],
+[
+26,
+"Hardwired (Live)",
+"3:30",
+"HU"
+]
+],
+"seasons": [
+[
+1,
+"72 Seasons",
+"7:39",
+"HUK"
+],
+[
+2,
+"Shadows Follow",
+"6:12",
+""
+],
+[
+3,
+"Screaming Suicide",
+"5:30",
+"HUT"
+],
+[
+4,
+"Sleepwalk My Life Away",
+"6:56",
+"HUT"
+],
+[
+5,
+"You Must Burn!",
+"7:03",
+"HUT"
+],
+[
+6,
+"Lux Æterna",
+"3:25",
+""
+],
+[
+7,
+"Crown of Barbed Wire",
+"5:49",
+"HUK"
+],
+[
+8,
+"Chasing Light",
+"6:45",
+"HUK"
+],
+[
+9,
+"If Darkness Had a Son",
+"6:36",
+"HUK"
+],
+[
+10,
+"Too Far Gone?",
+"4:34",
+""
+],
+[
+11,
+"Room of Mirrors",
+"5:34",
+""
+],
+[
+12,
+"Inamorata",
+"11:10",
+""
+]
+]
+}

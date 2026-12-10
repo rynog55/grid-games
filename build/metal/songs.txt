@@ -10,57 +10,57 @@ kill|7|Phantom Lord|5:01|H U M|
 kill|8|No Remorse|6:26|H U|
 kill|9|Seek & Destroy|6:54|H U|
 kill|10|Metal Militia|5:11|H U M|
-ride|1|Fight Fire with Fire|4:45|H U B|
+ride|1|Fight Fire with Fire|4:44|H U B|
 ride|2|Ride the Lightning|6:37|H U B M|
-ride|3|For Whom the Bell Tolls|5:09|H U B|single
-ride|4|Fade to Black|6:57|H U B K|single
+ride|3|For Whom the Bell Tolls|5:11|H U B|single
+ride|4|Fade to Black|6:55|H U B K|single
 ride|5|Trapped Under Ice|4:04|H U K|
 ride|6|Escape|4:24|H U B K|
 ride|7|Creeping Death|6:36|H U B K|single
-ride|8|The Call of Ktulu|8:53|H U B M|inst
-master|1|Battery|5:12|H U|
-master|2|Master of Puppets|8:35|H U B K|single
-master|3|The Thing That Should Not Be|6:36|H U K|
-master|4|Welcome Home (Sanitarium)|6:27|H U K|single
-master|5|Disposable Heroes|8:16|H K|
+ride|8|The Call of Ktulu|8:55|H U B M|inst grammy
+master|1|Battery|5:13|H U|
+master|2|Master of Puppets|8:36|H U B K|single
+master|3|The Thing That Should Not Be|6:37|H U K|
+master|4|Welcome Home (Sanitarium)|6:28|H U K|single
+master|5|Disposable Heroes|8:17|H K|
 master|6|Leper Messiah|5:40|H U|
-master|7|Orion|8:27|H U B|inst
-master|8|Damage, Inc.|5:32|H U B K|
-justice|1|Blackened|6:41|H U N|
-justice|2|...And Justice for All|9:44|H U K|
-justice|3|Eye of the Beholder|6:30|H U K|single
-justice|4|One|7:27|H U|single grammy
+master|7|Orion|8:28|H U B|inst
+master|8|Damage, Inc.|5:33|H U B K|
+justice|1|Blackened|6:42|H U N|
+justice|2|...And Justice for All|9:46|H U K|
+justice|3|Eye of the Beholder|6:25|H U K|single
+justice|4|One|7:26|H U|single grammy
 justice|5|The Shortest Straw|6:35|H U|
 justice|6|Harvester of Sorrow|5:45|H U|single
-justice|7|The Frayed Ends of Sanity|7:44|H U K|
-justice|8|To Live Is to Die|9:48|H U B|
-justice|9|Dyers Eve|5:13|H U K|
+justice|7|The Frayed Ends of Sanity|7:43|H U K|
+justice|8|To Live Is to Die|9:49|H U B|
+justice|9|Dyers Eve|5:14|H U K|
 black|1|Enter Sandman|5:31|H U K|single
 black|2|Sad but True|5:24|H U|single
 black|3|Holier Than Thou|3:47|H U|
-black|4|The Unforgiven|6:26|H U K|single
+black|4|The Unforgiven|6:27|H U K|single
 black|5|Wherever I May Roam|6:44|H U|single
-black|6|Don't Tread on Me|3:59|H U|
-black|7|Through the Never|4:01|H U K|
+black|6|Don't Tread on Me|4:00|H U|
+black|7|Through the Never|4:04|H U K|
 black|8|Nothing Else Matters|6:28|H U|single
 black|9|Of Wolf and Man|4:16|H U K|
 black|10|The God That Failed|5:08|H U|
 black|11|My Friend of Misery|6:49|H U N|
-black|12|The Struggle Within|3:51|H U|
+black|12|The Struggle Within|3:53|H U|
 load|1|Ain't My Bitch|5:04|H U|
 load|2|2 X 4|5:28|H U K|
 load|3|The House Jack Built|6:39|H U K|
-load|4|Until It Sleeps|4:30|H U|single
-load|5|King Nothing|5:28|H U K|single
+load|4|Until It Sleeps|4:28|H U|single
+load|5|King Nothing|5:30|H U K|single
 load|6|Hero of the Day|4:22|H U K|single
 load|7|Bleeding Me|8:18|H U K|
 load|8|Cure|4:54|H U|
 load|9|Poor Twisted Me|4:00|H U|
 load|10|Wasting My Hate|3:57|H U K|
-load|11|Mama Said|5:19|H U|single
-load|12|Thorn Within|5:51|H U K|
+load|11|Mama Said|5:20|H U|single
+load|12|Thorn Within|5:52|H U K|
 load|13|Ronnie|5:17|H U|
-load|14|The Outlaw Torn|9:48|H U|
+load|14|The Outlaw Torn|9:49|H U|
 reload|1|Fuel|4:29|H U K|single
 reload|2|The Memory Remains|4:39|H U|single
 reload|3|Devil's Dance|5:18|H U|
@@ -70,52 +70,52 @@ reload|6|Slither|5:13|H U K|
 reload|7|Carpe Diem Baby|6:12|H U K|
 reload|8|Bad Seed|4:05|H U K|
 reload|9|Where the Wild Things Are|6:52|H U N|
-reload|10|Prince Charming|6:05|H U|
+reload|10|Prince Charming|6:04|H U|
 reload|11|Low Man's Lyric|7:36|H U|
 reload|12|Attitude|5:16|H U|
 reload|13|Fixxxer|8:15|H U K|
 anger|1|Frantic|5:50|H U K R|single
 anger|2|St. Anger|7:21|H U K R|single grammy
 anger|3|Some Kind of Monster|8:25|H U K R|single
-anger|4|Dirty Window|5:25|H U K R|
+anger|4|Dirty Window|5:24|H U K R|
 anger|5|Invisible Kid|8:30|H U K R|
 anger|6|My World|5:45|H U K R|
 anger|7|Shoot Me Again|7:10|H U K R|
 anger|8|Sweet Amber|5:27|H U K R|
 anger|9|The Unnamed Feeling|7:08|H U K R|single
-anger|10|Purify|5:14|H U K R|
+anger|10|Purify|5:13|H U K R|
 anger|11|All Within My Hands|8:48|H U K R|
-death|1|That Was Just Your Life|7:08|H U K T|
-death|2|The End of the Line|7:52|H U K T|
+death|1|That Was Just Your Life|7:10|H U K T|
+death|2|The End of the Line|7:50|H U K T|
 death|3|Broken, Beat & Scarred|6:25|H U K T|single
-death|4|The Day That Never Comes|7:56|H U K T|single
-death|5|All Nightmare Long|7:58|H U K T|single
-death|6|Cyanide|6:40|H U K T|single
+death|4|The Day That Never Comes|7:55|H U K T|single
+death|5|All Nightmare Long|8:01|H U K T|single
+death|6|Cyanide|6:41|H U K T|single
 death|7|The Unforgiven III|7:47|H U K T|
-death|8|The Judas Kiss|8:01|H U K T|single
-death|9|Suicide & Redemption|9:58|H U K T|inst
+death|8|The Judas Kiss|8:02|H U K T|single
+death|9|Suicide & Redemption|9:57|H U K T|inst
 death|10|My Apocalypse|5:01|H U K T|single grammy
-hardwired|1|Hardwired|3:09|H U|single
-hardwired|2|Atlas, Rise!|6:28|H U|single
-hardwired|3|Now That We're Dead|6:59|H U|
+hardwired|1|Hardwired|3:10|H U|single
+hardwired|2|Atlas, Rise!|6:30|H U|single
+hardwired|3|Now That We're Dead|7:00|H U|
 hardwired|4|Moth into Flame|5:50|H U|single
-hardwired|5|Dream No More|6:29|H U|
+hardwired|5|Dream No More|6:30|H U|
 hardwired|6|Halo on Fire|8:15|H U|
-hardwired|7|Confusion|6:42|H U|
+hardwired|7|Confusion|6:43|H U|
 hardwired|8|ManUNkind|6:55|H U T|
 hardwired|9|Here Comes Revenge|7:17|H U|
-hardwired|10|Am I Savage?|6:29|H U|
+hardwired|10|Am I Savage?|6:30|H U|
 hardwired|11|Murder One|5:45|H U|
 hardwired|12|Spit Out the Bone|7:09|H U|
-seasons|1|72 Seasons|7:39|H U|single
+seasons|1|72 Seasons|7:39|H U K|single grammy
 seasons|2|Shadows Follow|6:12|H U|
-seasons|3|Screaming Suicide|5:30|H U|single
+seasons|3|Screaming Suicide|5:30|H U T|single
 seasons|4|Sleepwalk My Life Away|6:56|H U T|
-seasons|5|You Must Burn!|7:03|H U|
-seasons|6|Lux Æterna|3:26|H U|single
-seasons|7|Crown of Barbed Wire|5:49|H U|
-seasons|8|Chasing Light|6:45|H U|
-seasons|9|If Darkness Had a Son|6:36|H U|single
+seasons|5|You Must Burn!|7:03|H U T|
+seasons|6|Lux Æterna|3:25|H U|single
+seasons|7|Crown of Barbed Wire|5:49|H U K|
+seasons|8|Chasing Light|6:45|H U K|
+seasons|9|If Darkness Had a Son|6:36|H U K|single
 seasons|10|Too Far Gone?|4:34|H U|
 seasons|11|Room of Mirrors|5:34|H U|
 seasons|12|Inamorata|11:10|H U|

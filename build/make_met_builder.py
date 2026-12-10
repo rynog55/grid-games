@@ -33,7 +33,7 @@ sub("Rows and columns can be houses, groups like the Order of the Phoenix or Dum
 i = p.index("<b>Easy</b> uses the four houses"); j = p.index("Your guesses are saved on this device.</p>", i)
 p = p[:i] + ("Only songs from the 11 studio albums count, not covers, live albums or bonus tracks. "
              "Writing credits are as printed on each album. \"Former member credit\" means Dave Mustaine, Cliff Burton or Jason Newsted. "
-             "\"Single\" includes promo singles. \"Grammy winner\" means the song itself won. "
+             "\"Single\" includes promo singles. \"Grammy winner\" means the song itself won (The Call of Ktulu won for its live orchestra version). "
              "<b>Easy</b> uses the first five albums, from Kill 'Em All to the Black Album; <b>Hard</b> adds the six albums since, plus more writer and track facts. "
              "This is a fan-made game and isn't affiliated with Metallica. ") + p[j:]
 i = p.index("const TYPE_ROWS = { G:"); j = p.index("const CLASH = [['y1','y2'],['pure','half']", i)
