@@ -17,6 +17,7 @@ Phone-friendly browser games built with Claude Code. Each game is one self-conta
 | `games/galaxy-grid.html` | Galaxy Grid: Star Wars trivia grid, Episodes I–VI only (films and factions × character traits), with Medium and Hard modes. |
 | `games/throne-grid.html` | Throne Grid: Game of Thrones trivia grid, HBO show only (houses and groups × fates and titles), with Medium and Hard modes. |
 | `games/scranton-grid.html` | Scranton Grid: The Office (US) trivia grid (departments × life events), styled like the show's typewriter title card, with Medium and Hard modes. |
+- **Metal Grid** (`games/metal-grid.html`, `site/metal-grid.html`): Metallica songs from the 11 studio albums. Rows are albums; columns are writing credits, length, track position, singles and Grammys. Track data is hand-entered in `build/metal/songs.txt`; no lyrics are used.
 | `games/bigblue-grid.html` | Big Blue Grid: Kentucky Wildcats basketball trivia grid (UK coaches × titles, NBA draft, honors), with Medium and Hard modes. |
 | `games/flannel-grid.html` | '90s alternative trivia grid built from a 327-song Spotify playlist (bands × chart, mood and release facts), with Medium and Hard modes. |
 
